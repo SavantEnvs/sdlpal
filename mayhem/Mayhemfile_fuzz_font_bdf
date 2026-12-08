@@ -1,0 +1,12 @@
+# File-input target: the BDF loader calls TerminateOnError() -> exit() on an unsupported
+# CHARSET_REGISTRY or a SIZE other than 15/16, so it runs a file-input driver
+# (one process per input, harnesses/file_font_bdf.c) instead of libFuzzer, which would count
+# every such exit as a crash.
+project: savantenvs/sdlpal
+target: fuzz-font-bdf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-font-bdf/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/file_font_bdf @@
+    timeout: 10

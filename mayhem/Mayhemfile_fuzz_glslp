@@ -1,0 +1,9 @@
+project: savantenvs/sdlpal
+target: fuzz-glslp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-glslp/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_glslp
+    libfuzzer: true
+    timeout: 10

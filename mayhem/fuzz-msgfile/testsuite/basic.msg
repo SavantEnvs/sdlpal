@@ -1,0 +1,28 @@
+# test
+[BEGIN SETTING]
+UseISOFont=0
+FontFlavor=unifont
+[END SETTING]
+[BEGIN WORDS]
+1=Sword
+2=Herb
+3=Fire
+[END WORDS]
+[BEGIN MESSAGE] 1
+Hello, \'world\'!
+[END MESSAGE]
+[BEGIN MESSAGE] 2
+Second line
+[CLEAR MESSAGE]
+Third
+[END MESSAGE]
+[BEGIN DESCRIPTIONS]
+1=A sword.
+[END DESCRIPTIONS]
+[BEGIN CREDITS]
+1=Credits line
+[END CREDITS]
+[BEGIN LAYOUT]
+EquipImageBox=8,8
+RoleName=110,8
+[END LAYOUT]

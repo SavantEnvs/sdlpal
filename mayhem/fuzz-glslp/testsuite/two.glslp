@@ -1,0 +1,13 @@
+shaders = 2
+shader0 = "a.glsl"
+filter_linear0 = true
+scale_type0 = viewport
+scale0 = 2.0
+shader1 = "b.glsl"
+wrap_mode1 = repeat
+textures = "LUT"
+LUT = "lut.png"
+LUT_linear = false
+parameters = "P1;P2"
+P1 = 0.5
+P2 = 1.0

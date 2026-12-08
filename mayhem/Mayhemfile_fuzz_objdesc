@@ -1,0 +1,9 @@
+project: savantenvs/sdlpal
+target: fuzz-objdesc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-objdesc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_objdesc
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/sdlpal
+target: fuzz-midi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-midi/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_midi
+    libfuzzer: true
+    timeout: 10
